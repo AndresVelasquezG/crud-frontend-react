@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:3000/users";
+const API = "https://crud-backend-nestjs-jwm4.onrender.com/users";
 
 export const getUsers = () => axios.get(API);
 export const createUser = (data) => axios.post(API, data);
